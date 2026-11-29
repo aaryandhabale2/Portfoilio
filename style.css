@@ -639,3 +639,10 @@ body { -webkit-font-smoothing: auto; text-rendering: optimizeLegibility; }
   .work-copy > span { font-size: 13px; }
   .tech-strip-items { font-size: 11px; }
 }
+.tech-strip-items { flex: 1; justify-content: space-between; gap: 14px clamp(26px, 3vw, 44px); }
+@media (max-width: 900px) {
+  .tech-strip-items { justify-content: flex-start; gap: 14px clamp(20px, 4vw, 32px); }
+}
+@media (max-width: 680px) {
+  .tech-strip-items { gap: 14px 24px; }
+}
