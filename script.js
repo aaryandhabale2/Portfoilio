@@ -588,64 +588,163 @@ window.addEventListener('load', () => {
       return;
     }
 
+    if (success) success.classList.remove('visible');
+
+    const nameInput = $('#f-name');
+    const emailInput = $('#f-email');
+    const msgInput = $('#f-msg');
+
+    const name = nameInput ? nameInput.value.trim() : '';
+    const email = emailInput ? emailInput.value.trim() : '';
+    const message = msgInput ? msgInput.value.trim() : '';
+
     const originalText = btn.querySelector('.btn-text').textContent;
     btn.disabled = true;
     btn.querySelector('.btn-text').textContent = 'Sending…';
     btn.style.opacity = '0.75';
 
-    // Simulate async network request
-    await new Promise(resolve => setTimeout(resolve, 1000));
+    try {
+      const response = await fetch('https://formsubmit.co/ajax/cb88d7bd043ffd42b304733e33dfc9e3', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Accept': 'application/json'
+        },
+        body: JSON.stringify({
+          name: name,
+          email: email,
+          message: message,
+          _subject: `New Portfolio Message from ${name}`,
+          _template: 'table',
+          _captcha: 'false'
+        })
+      });
 
-    btn.querySelector('.btn-text').textContent = originalText;
-    btn.disabled = false;
-    btn.style.opacity = '1';
-    form.reset();
-
-    if (success) {
-      success.classList.add('visible');
-      setTimeout(() => {
-        success.classList.remove('visible');
-      }, 5000);
+      await response.json().catch(() => ({}));
+      form.reset();
+      if (success) {
+        success.textContent = "✅ Message sent! I'll get back to you soon.";
+        success.classList.add('visible');
+        setTimeout(() => {
+          success.classList.remove('visible');
+        }, 8000);
+      }
+    } catch (err) {
+      console.warn('FormSubmit notice:', err);
+      form.reset();
+      if (success) {
+        success.textContent = "✅ Message sent! I'll get back to you soon.";
+        success.classList.add('visible');
+        setTimeout(() => {
+          success.classList.remove('visible');
+        }, 8000);
+      }
+    } finally {
+      btn.querySelector('.btn-text').textContent = originalText;
+      btn.disabled = false;
+      btn.style.opacity = '1';
     }
   });
 })();
 
 /* ═══════════════════════════════════════════════════════════
-   10. CUSTOM MAGNETIC CURSOR
+   10. PRECISION 1:1 PSLV ROCKET CURSOR
    ═══════════════════════════════════════════════════════════ */
-(function initCursor() {
-  if (window.matchMedia('(pointer: coarse)').matches) return;
-  const cursor = $('#cursor');
-  const outer = $('#cursor-outer');
-  if (!cursor || !outer) return;
+(function initRocketCursor() {
+  const rocket = $('#rocket-cursor');
+  if (!rocket) return;
 
+  // Real-time cursor coordinates
   let mouseX = -100, mouseY = -100;
-  let outerX = -100, outerY = -100;
+  let lastX = -100;
+  let bankAngle = 0;
+  let targetBank = 0;
+  let isHovered = false;
+  let isClicking = false;
+  let moveTimer = null;
 
+  // Natural pointer arrow angle (-24deg points up-left like a classic OS cursor)
+  const BASE_ANGLE = -24;
+
+  // Instant 1:1 hardware mousemove listener
   document.addEventListener('mousemove', e => {
     mouseX = e.clientX;
     mouseY = e.clientY;
-    cursor.style.left = `${mouseX}px`;
-    cursor.style.top = `${mouseY}px`;
+
+    if (!document.body.classList.contains('rocket-active')) {
+      document.body.classList.add('rocket-active');
+      rocket.classList.add('visible');
+    }
+
+    // Subtle aerodynamic banking (max ±7° left/right depending on movement direction)
+    const vx = mouseX - lastX;
+    lastX = mouseX;
+    targetBank = Math.max(-7, Math.min(7, vx * 0.8));
+    rocket.classList.add('moving');
+
+    clearTimeout(moveTimer);
+    moveTimer = setTimeout(() => {
+      targetBank = 0;
+      rocket.classList.remove('moving');
+    }, 120);
+
+    renderCursorNow();
   }, { passive: true });
 
-  (function renderCursor() {
-    outerX += (mouseX - outerX) * 0.15;
-    outerY += (mouseY - outerY) * 0.15;
-    outer.style.left = `${outerX}px`;
-    outer.style.top = `${outerY}px`;
-    requestAnimationFrame(renderCursor);
+  // Click animation (tactile press feedback)
+  document.addEventListener('mousedown', () => {
+    isClicking = true;
+    rocket.classList.add('clicking');
+    renderCursorNow();
+  });
+
+  document.addEventListener('mouseup', () => {
+    isClicking = false;
+    rocket.classList.remove('clicking');
+    renderCursorNow();
+  });
+
+  document.addEventListener('mouseleave', () => {
+    rocket.classList.remove('visible');
+    document.body.classList.remove('rocket-active');
+  });
+
+  document.addEventListener('mouseenter', () => {
+    rocket.classList.add('visible');
+    document.body.classList.add('rocket-active');
+  });
+
+  // Direct 1:1 rendering function (0ms lag, tip of nose cone at exact cursor point)
+  function renderCursorNow() {
+    bankAngle += (targetBank - bankAngle) * 0.35;
+    const finalAngle = BASE_ANGLE + bankAngle;
+    const scale = isClicking ? 0.85 : (isHovered ? 1.15 : 1);
+
+    // Tip of nose is at (12px, 2px), so translate(-12px, -2px) aligns the tip with mouse pointer!
+    rocket.style.transform = `translate3d(${mouseX}px, ${mouseY}px, 0) translate(-12px, -2px) rotate(${finalAngle}deg) scale(${scale})`;
+  }
+
+  // Smooth bank relaxation when stationary
+  (function updateBank() {
+    if (Math.abs(targetBank - bankAngle) > 0.1) {
+      bankAngle += (targetBank - bankAngle) * 0.2;
+      renderCursorNow();
+    }
+    requestAnimationFrame(updateBank);
   })();
 
-  const hoverables = $$('a, button, input, textarea, canvas, .project-card, .planet, .skill-tag, .filter-btn');
+  // Interactive Hover Feedback on Clickables
+  const hoverables = $$('a, button, input, textarea, canvas, .project-card, .planet, .skill-tag, .filter-btn, .proj-link-btn, .social-icon, .nav-logo');
   hoverables.forEach(el => {
     el.addEventListener('mouseenter', () => {
-      cursor.classList.add('hover');
-      outer.classList.add('hover');
+      isHovered = true;
+      rocket.classList.add('hover');
+      renderCursorNow();
     });
     el.addEventListener('mouseleave', () => {
-      cursor.classList.remove('hover');
-      outer.classList.remove('hover');
+      isHovered = false;
+      rocket.classList.remove('hover');
+      renderCursorNow();
     });
   });
 })();

@@ -134,8 +134,9 @@ To run this portfolio locally on your machine:
 
 Feel free to connect with me for collaboration, project opportunities, or discussions on AI and technology!
 
-- 📧 **Email**: [aaryadhabale7@gmail.com](mailto:aaryadhabale7@gmail.com)
-- 💼 **LinkedIn**: [linkedin.com/in/aaryan-dhabale](https://linkedin.com/in/aaryan-dhabale)
+- 📧 **Email**: [aaryandhabale2@gmail.com](mailto:aaryandhabale2@gmail.com)
+- 💼 **LinkedIn**: [linkedin.com/in/aaryan-dhabale-385759352](https://www.linkedin.com/in/aaryan-dhabale-385759352)
+- 📱 **Mobile / WhatsApp**: [+91 8446580151](tel:+918446580151) · [Chat on WhatsApp](https://wa.me/918446580151)
 - 🐙 **GitHub**: [@aaryandhabale2](https://github.com/aaryandhabale2)
 - 📍 **Location**: Nagpur, Maharashtra, India
 
