@@ -611,3 +611,31 @@ body { color: var(--ink); background: var(--paper); }
 @media (prefers-reduced-motion: reduce) {
   .profile-portrait { animation: none; }
 }
+
+body { -webkit-font-smoothing: auto; text-rendering: optimizeLegibility; }
+.eyebrow, .section-marker, .project-count, .project-kicker, .dashboard-kicker,
+.contact-details small, .footer-brand small, .tech-strip-label, .tech-strip-items,
+.selected-work-heading > span, .work-number, .work-copy > span, .stat-card p,
+.expertise-row > span, .project-info > p, .timeline-item > p:last-child,
+.github-metrics span, .language-list > div, .leetcode-total span, .difficulty-list > div,
+.profile-portrait figcaption, .language-footnote, .form-note, .contact-form label,
+.footer-social a, .back-to-top { color: #33463a; }
+.section-marker { font-size: 10px; font-weight: 600; }
+.project-count, .dashboard-kicker, .contact-details small, .footer-brand small,
+.tech-strip-label { font-size: 10px; font-weight: 600; }
+.project-kicker { font-size: 11px; font-weight: 600; }
+.tech-strip-items { font-size: 11px; font-weight: 600; }
+.selected-work-heading > span, .work-number { font-size: 15px; font-weight: 500; }
+.work-copy > span { font-size: 15px; font-weight: 500; }
+.stat-card p { font-size: 11px; font-weight: 500; }
+.project-info > p, .timeline-item > p:last-child { color: #33463a; }
+.language-list > div, .difficulty-list > div { font-size: 12px; }
+.language-footnote, .form-note { color: #4a5d50; font-size: 12px; }
+.profile-portrait figcaption { color: #33463a; font-size: 10px; }
+@media (max-width: 900px) {
+  .work-copy > span { font-size: 14px; }
+}
+@media (max-width: 680px) {
+  .work-copy > span { font-size: 13px; }
+  .tech-strip-items { font-size: 11px; }
+}
