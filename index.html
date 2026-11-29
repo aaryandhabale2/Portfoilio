@@ -3,27 +3,26 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#080c09" />
+    <meta name="theme-color" content="#f8f6ee" />
     <meta name="description" content="Aaryan Dhabale is a data science student exploring machine learning, computer vision, and thoughtful software." />
     <title>Aaryan Dhabale — Machine Learning &amp; Data Science</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="style.css?v=7" />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=DM+Serif+Display&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css?v=8" />
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
       <div class="header-inner">
         <a class="brand" href="#top" aria-label="Aaryan Dhabale, home">
-          <span class="brand-mark" aria-hidden="true">AD</span>
-          <span class="brand-name">Aaryan Dhabale<span>DATA SCIENCE · AI / ML</span></span>
+          <span class="brand-name">Aaryan Dhabale<span aria-hidden="true">.</span></span>
         </a>
         <button class="menu-toggle" type="button" aria-label="Open navigation" aria-controls="site-nav" aria-expanded="false">
           <span></span><span></span>
         </button>
         <nav class="site-nav" id="site-nav" aria-label="Main navigation">
-          <a href="#top">Home</a>
+          <a href="#top" aria-current="page">Home</a>
           <a href="#about">About</a>
           <a href="#skills">Skills</a>
           <a href="#projects">Projects</a>
@@ -37,7 +36,7 @@
     <main id="main">
       <section class="hero page-shell" id="top" aria-labelledby="hero-title">
         <div class="hero-copy">
-          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span> MACHINE LEARNING &amp; DATA SCIENCE</p>
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span> Machine learning &amp; data science</p>
           <h1 id="hero-title">Aaryan<br /><span>Dhabale</span></h1>
           <p class="hero-intro">I&apos;m a data science student. My projects use satellite data to flag fires, face recognition to track attendance, and health records to explore heart disease risk.</p>
           <div class="hero-actions">
@@ -45,12 +44,17 @@
             <a class="button button-quiet" href="#contact">Get in touch <span aria-hidden="true">↓</span></a>
           </div>
         </div>
-        <div class="hero-visual">
-          <div class="hero-glow" aria-hidden="true"></div>
-          <div class="hero-orbit orbit-one" aria-hidden="true"></div>
-          <div class="hero-orbit orbit-two" aria-hidden="true"></div>
-          <div class="hero-image-wrap"><img src="images/aaryan-professional.png" alt="Anime-style portrait of a young professional with glasses, a white shirt, and navy tie" fetchpriority="high" decoding="async" /></div>
-        </div>
+        <aside class="selected-work" aria-labelledby="selected-work-title">
+          <div class="selected-work-heading">
+            <h2 id="selected-work-title">Selected work</h2>
+            <span aria-label="Three selected projects">01—03</span>
+          </div>
+          <ol class="selected-work-list">
+            <li><a class="selected-work-item" href="https://github.com/aaryandhabale2/satellite-fire-detection-ai" target="_blank" rel="noopener noreferrer"><span class="work-number" aria-hidden="true">01</span><span class="work-copy"><strong>Satellite fire alerts</strong><span>Satellite data · Computer vision</span></span><span class="work-arrow" aria-hidden="true">↘</span></a></li>
+            <li><a class="selected-work-item" href="https://github.com/aaryandhabale2/AI-Based-Attendance-System-with-Face-And-Voice-Recognization" target="_blank" rel="noopener noreferrer"><span class="work-number" aria-hidden="true">02</span><span class="work-copy"><strong>Automated attendance</strong><span>Face recognition · Deep learning</span></span><span class="work-arrow" aria-hidden="true">↘</span></a></li>
+            <li><a class="selected-work-item" href="https://github.com/aaryandhabale2/Heart-Disease-Prediction" target="_blank" rel="noopener noreferrer"><span class="work-number" aria-hidden="true">03</span><span class="work-copy"><strong>Heart disease prediction</strong><span>Random forest · Health data</span></span><span class="work-arrow" aria-hidden="true">↘</span></a></li>
+          </ol>
+        </aside>
       </section>
 
       <section class="tech-strip page-shell" aria-label="Technologies I work with">
@@ -67,6 +71,10 @@
             <p>I study data science, with a focus on machine learning and computer vision. I&apos;m also interested in the web development side: building an interface people can use to try a model for themselves.</p>
             <a class="inline-link" href="#skills">See what I&apos;ve learned <span aria-hidden="true">↗</span></a>
           </div>
+          <figure class="profile-portrait">
+            <img src="images/aaryan-professional.png" alt="Anime-style portrait of a young professional wearing glasses, a white shirt, and navy tie, standing with arms crossed in an office" loading="lazy" decoding="async" />
+            <figcaption>Curious by design · focused on impact</figcaption>
+          </figure>
           <div class="about-stat-grid" aria-label="At a glance">
             <article class="stat-card stat-violet"><span class="stat-symbol" aria-hidden="true">✳</span><strong>5<span>+</span></strong><p>Projects<br />completed</p></article>
             <article class="stat-card stat-pink"><span class="stat-symbol" aria-hidden="true">◌</span><strong>3<span>+</span></strong><p>Years of<br />learning</p></article>
