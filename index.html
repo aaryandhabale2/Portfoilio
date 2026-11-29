@@ -3,13 +3,13 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#f5f5f1" />
-    <meta name="description" content="Aaryan Dhabale is a data science student building practical AI, machine learning, computer vision, and geospatial projects." />
-    <title>Aaryan Dhabale — AI / ML & Data Science</title>
+    <meta name="theme-color" content="#f8f7ff" />
+    <meta name="description" content="Aaryan Dhabale is a data science student exploring machine learning, computer vision, and thoughtful software." />
+    <title>Aaryan Dhabale — Machine Learning &amp; Data Science</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="style.css?v=4" />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css?v=5" />
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -17,16 +17,19 @@
       <div class="header-inner">
         <a class="brand" href="#top" aria-label="Aaryan Dhabale, home">
           <span class="brand-mark" aria-hidden="true">AD</span>
-          <span class="brand-copy"><strong>Aaryan Dhabale</strong><small>AI / ML · DATA SCIENCE</small></span>
+          <span class="brand-name">Aaryan Dhabale<span>DATA SCIENCE · AI / ML</span></span>
         </a>
         <button class="menu-toggle" type="button" aria-label="Open navigation" aria-controls="site-nav" aria-expanded="false">
           <span></span><span></span>
         </button>
         <nav class="site-nav" id="site-nav" aria-label="Main navigation">
-          <a href="#work">Selected work</a>
+          <a href="#top">Home</a>
           <a href="#about">About</a>
-          <a href="#skills">Toolkit</a>
-          <a class="nav-contact" href="#contact">Let&apos;s talk <span aria-hidden="true">↗</span></a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#journey">Experience</a>
+          <a href="#contact">Contact</a>
+          <a class="nav-github" href="https://github.com/aaryandhabale2" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
         </nav>
       </div>
     </header>
@@ -34,92 +37,132 @@
     <main id="main">
       <section class="hero page-shell" id="top" aria-labelledby="hero-title">
         <div class="hero-copy">
-          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> OPEN TO INTERNSHIPS &amp; COLLABORATION</p>
-          <h1 id="hero-title">Turning real-world data into <span>useful intelligence.</span></h1>
-          <p class="hero-intro">I&apos;m Aaryan, a data science student exploring machine learning, computer vision, and the stories hidden in complex datasets.</p>
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span> MACHINE LEARNING &amp; DATA SCIENCE</p>
+          <h1 id="hero-title">Aaryan<br /><span>Dhabale</span><i class="hero-spark" aria-hidden="true">+</i></h1>
+          <p class="hero-intro">I&apos;m a data science student. I build practical projects with satellite data, computer vision, and machine learning to explore problems that matter.</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
-            <a class="text-link" href="mailto:aaryandhabale2@gmail.com">Get in touch <span aria-hidden="true">↗</span></a>
+            <a class="button button-primary" href="#projects">Browse my projects <span aria-hidden="true">↓</span></a>
+            <a class="button button-quiet" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
           </div>
-          <div class="hero-meta"><span>BASED IN NAGPUR, INDIA</span><span class="meta-rule" aria-hidden="true"></span><span>BUILDING WITH PURPOSE</span></div>
+          <div class="hero-note"><span class="note-orb" aria-hidden="true"></span><span>Curious mind. Real-world problems.<br /><strong>Based in Nagpur, India.</strong></span></div>
         </div>
-        <a class="hero-art" href="#work" aria-label="Explore the satellite fire alert project">
-          <img src="images/project-fire.jpg" alt="Satellite view visualizing detected fire locations" fetchpriority="high" />
-          <span class="art-topline"><span>FIELD NOTE 01</span><span>GEOSPATIAL / CV</span></span>
-          <span class="art-caption"><span class="art-index">01</span><span><strong>Seeing signals<br />from above.</strong><small>Satellite fire alert system</small></span><span class="art-arrow" aria-hidden="true">↗</span></span>
-          <span class="art-corner" aria-hidden="true">A · 01</span>
-        </a>
+        <div class="hero-visual" aria-label="Aaryan Neural Mapping personal mark">
+          <div class="hero-glow" aria-hidden="true"></div>
+          <div class="hero-orbit orbit-one" aria-hidden="true"></div>
+          <div class="hero-orbit orbit-two" aria-hidden="true"></div>
+          <div class="hero-image-wrap"><img src="images/aaryan-logo.png" alt="Aaryan Neural Mapping logo with a glowing brain and connected nodes" fetchpriority="high" /></div>
+          <div class="hero-sticker sticker-top"><span class="sticker-dot" aria-hidden="true"></span> LEARNING BY BUILDING</div>
+          <span class="visual-caption">IDEAS IN · INTELLIGENCE OUT</span>
+        </div>
       </section>
 
-      <section class="work-section page-shell section-pad" id="work" aria-labelledby="work-title">
+      <section class="intro-strip page-shell" aria-label="Portfolio highlights">
+        <p>MY WORK LIVES AT THE CROSSROADS OF</p>
+        <div><span>AI / ML</span><b aria-hidden="true">•</b><span>COMPUTER VISION</span><b aria-hidden="true">•</b><span>DATA SCIENCE</span></div>
+      </section>
+
+      <section class="about-section page-shell section-space" id="about" aria-labelledby="about-title">
+        <div class="section-marker"><span>01</span><span class="marker-line" aria-hidden="true"></span><span>ABOUT ME</span></div>
+        <div class="about-layout">
+          <div class="about-copy">
+            <p class="eyebrow">A LITTLE ABOUT ME</p>
+            <h2 id="about-title">What I like<br /><span>working on.</span></h2>
+            <p>I study data science, with a focus on machine learning and computer vision. I&apos;m also interested in the web development side: building an interface people can use to try a model for themselves.</p>
+            <a class="inline-link" href="#skills">See what I&apos;ve learned <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="about-stat-grid" aria-label="At a glance">
+            <article class="stat-card stat-violet"><span class="stat-symbol" aria-hidden="true">✳</span><strong>5<span>+</span></strong><p>Projects<br />completed</p></article>
+            <article class="stat-card stat-pink"><span class="stat-symbol" aria-hidden="true">◌</span><strong>3<span>+</span></strong><p>Years of<br />learning</p></article>
+            <article class="stat-card stat-lilac"><span class="stat-symbol" aria-hidden="true">↗</span><strong class="stat-words">Problem<br />solver</strong><p>At heart</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="skills-section page-shell section-space" id="skills" aria-labelledby="skills-title">
         <div class="section-heading">
-          <div><p class="eyebrow">A FEW THINGS I&apos;VE BUILT</p><h2 id="work-title">Selected work<span class="heading-period">.</span></h2></div>
-          <p class="section-aside">Experiments and projects at the intersection of data, people, and the physical world.</p>
+          <div><div class="section-marker"><span>02</span><span class="marker-line" aria-hidden="true"></span><span>MY SKILLS</span></div><p class="eyebrow">A TOOLKIT THAT KEEPS GROWING</p><h2 id="skills-title">Technologies<br /><span>I work with.</span></h2></div>
+          <p class="section-aside">Tools for finding patterns, testing ideas, and making useful things out of data.</p>
         </div>
-        <div class="work-toolbar">
-          <p>PROJECT INDEX <span>— 03</span></p>
-          <div class="filters" role="group" aria-label="Filter projects">
-            <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All</button>
-            <button class="filter-button" type="button" data-filter="cv" aria-pressed="false">Computer vision</button>
-            <button class="filter-button" type="button" data-filter="ml" aria-pressed="false">Machine learning</button>
+        <div class="skill-cloud" aria-label="Technologies">
+          <span class="skill-chip"><b>Py</b>Python</span><span class="skill-chip"><b>TF</b>TensorFlow</span><span class="skill-chip"><b>Sk</b>Scikit-Learn</span><span class="skill-chip"><b>Pt</b>PyTorch</span><span class="skill-chip"><b>CV</b>OpenCV</span><span class="skill-chip"><b>Pd</b>Pandas</span><span class="skill-chip"><b>SQL</b>SQL / Databases</span><span class="skill-chip"><b>Re</b>React</span><span class="skill-chip"><b>JS</b>JavaScript</span><span class="skill-chip"><b>Git</b>Git</span>
+        </div>
+        <div class="expertise-row"><span>MY EXPERTISE</span><div><span>AI / ML</span><span>Data Science</span><span>Computer Vision</span><span>Web Development</span><span>Problem Solving</span></div></div>
+      </section>
+
+      <section class="projects-section section-space" id="projects" aria-labelledby="projects-title">
+        <div class="page-shell">
+          <div class="section-heading project-heading">
+            <div><div class="section-marker"><span>03</span><span class="marker-line" aria-hidden="true"></span><span>SELECTED WORK</span></div><p class="eyebrow">A CLOSER LOOK AT MY PROJECTS</p><h2 id="projects-title">Built to explore.<br /><span>Made to matter.</span></h2></div>
+            <p class="section-aside">Experiments in intelligent systems, computer vision, and data-driven decisions.</p>
+          </div>
+          <div class="project-filters" role="group" aria-label="Filter projects">
+            <span class="project-count">PROJECTS <b>01—03</b></span>
+            <div><button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All work</button><button class="filter-button" type="button" data-filter="cv" aria-pressed="false">Computer vision</button><button class="filter-button" type="button" data-filter="ml" aria-pressed="false">Machine learning</button></div>
+          </div>
+          <div class="project-grid" id="project-grid">
+            <article class="project-card" data-category="cv">
+              <a class="project-image" href="https://github.com/aaryandhabale2/satellite-fire-detection-ai" target="_blank" rel="noopener noreferrer" aria-label="View Satellite Fire Alert System on GitHub"><img src="images/project-fire.jpg" alt="Satellite imagery used for fire detection" loading="lazy" decoding="async" /><span class="project-number">01</span><span class="image-link" aria-hidden="true">↗</span></a>
+              <div class="project-info"><div class="project-kicker"><span>COMPUTER VISION · GEO DATA</span><span>01 / 03</span></div><h3>Satellite fire alerts</h3><p>Detection and classification of industrial fires using NASA FIRMS and satellite data, with real-time alerts.</p><div class="tag-list"><span>Python</span><span>Computer Vision</span><span>Satellite Data</span></div><a class="code-link" href="https://github.com/aaryandhabale2/satellite-fire-detection-ai" target="_blank" rel="noopener noreferrer">View code <span aria-hidden="true">↗</span></a></div>
+            </article>
+            <article class="project-card" data-category="cv">
+              <a class="project-image" href="https://github.com/aaryandhabale2/AI-Based-Attendance-System-with-Face-And-Voice-Recognization" target="_blank" rel="noopener noreferrer" aria-label="View automated attendance system on GitHub"><img src="images/project-attendance.jpg" alt="Concept image for a face-recognition attendance system" loading="lazy" decoding="async" /><span class="project-number">02</span><span class="image-link" aria-hidden="true">↗</span></a>
+              <div class="project-info"><div class="project-kicker"><span>DEEP LEARNING · CV</span><span>02 / 03</span></div><h3>Automated attendance</h3><p>A face-recognition-based smart attendance system for colleges, built with deep learning.</p><div class="tag-list"><span>Python</span><span>Deep Learning</span><span>Flask</span></div><a class="code-link" href="https://github.com/aaryandhabale2/AI-Based-Attendance-System-with-Face-And-Voice-Recognization" target="_blank" rel="noopener noreferrer">View code <span aria-hidden="true">↗</span></a></div>
+            </article>
+            <article class="project-card" data-category="ml">
+              <a class="project-image" href="https://github.com/aaryandhabale2/Heart-Disease-Prediction" target="_blank" rel="noopener noreferrer" aria-label="View heart disease prediction project on GitHub"><img src="images/project-heart.jpg" alt="Health analytics visualization for heart disease prediction" loading="lazy" decoding="async" /><span class="project-number">03</span><span class="image-link" aria-hidden="true">↗</span></a>
+              <div class="project-info"><div class="project-kicker"><span>HEALTH DATA · CLASSIFICATION</span><span>03 / 03</span></div><h3>Heart disease prediction</h3><p>A machine-learning model reaching 90.16% accuracy to estimate risk from ECG, cholesterol, and vitals data.</p><div class="tag-list"><span>Python</span><span>Random Forest</span><span>Scikit-learn</span></div><a class="code-link" href="https://github.com/aaryandhabale2/Heart-Disease-Prediction" target="_blank" rel="noopener noreferrer">View code <span aria-hidden="true">↗</span></a></div>
+            </article>
+          </div>
+          <p class="filter-empty" hidden>No projects in this category yet.</p>
+        </div>
+      </section>
+
+      <section class="journey-section page-shell section-space" id="journey" aria-labelledby="journey-title">
+        <div class="section-heading journey-heading">
+          <div><div class="section-marker"><span>04</span><span class="marker-line" aria-hidden="true"></span><span>MY JOURNEY</span></div><p class="eyebrow">SMALL STEPS, BIG QUESTIONS</p><h2 id="journey-title">What I&apos;ve learned<br /><span>so far.</span></h2></div>
+          <p class="section-aside">Every year has brought a new question, a new skill, or something worth building.</p>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item"><span class="timeline-dot" aria-hidden="true"></span><p class="timeline-year">2019</p><h3>School</h3><p>Began my learning journey.</p></article>
+          <article class="timeline-item"><span class="timeline-dot" aria-hidden="true"></span><p class="timeline-year">2022</p><h3>Engineering</h3><p>B.Tech in Data Science at JSCOE Nagpur.</p></article>
+          <article class="timeline-item"><span class="timeline-dot" aria-hidden="true"></span><p class="timeline-year">2023</p><h3>Exploring</h3><p>Started exploring AI, ML &amp; data science.</p></article>
+          <article class="timeline-item"><span class="timeline-dot" aria-hidden="true"></span><p class="timeline-year">2024</p><h3>Projects</h3><p>Built real-world AI / ML projects.</p></article>
+          <article class="timeline-item"><span class="timeline-dot" aria-hidden="true"></span><p class="timeline-year">2025</p><h3>Building</h3><p>Focused on solving bigger problems.</p></article>
+          <article class="timeline-item timeline-future"><span class="timeline-dot" aria-hidden="true"></span><p class="timeline-year">FUTURE</p><h3>Impact</h3><p>Building solutions that impact lives.</p></article>
+        </div>
+      </section>
+
+      <section class="stats-section section-space" aria-labelledby="stats-title">
+        <div class="page-shell">
+          <div class="section-heading stats-heading"><div><div class="section-marker"><span>05</span><span class="marker-line" aria-hidden="true"></span><span>CODE, LEARN, IMPROVE</span></div><p class="eyebrow">A FEW NUMBERS FROM MY JOURNEY</p><h2 id="stats-title">My developer<br /><span>stats.</span></h2></div><p class="section-aside">A snapshot of what I&apos;ve been learning and building across code platforms.</p></div>
+          <div class="stats-grid">
+            <article class="dashboard-card github-card"><div class="dashboard-heading"><div><span class="dashboard-kicker">GITHUB OVERVIEW</span><h3>Consistent curiosity.</h3></div><a href="https://github.com/aaryandhabale2" target="_blank" rel="noopener noreferrer" aria-label="Visit Aaryan's GitHub profile">↗</a></div><div class="github-metrics"><div><strong>13</strong><span>Contributions<br />this year</span></div><div><strong>6</strong><span>Public<br />repositories</span></div></div><div class="contribution-chart" aria-label="Contribution activity overview"><span style="--level: 1"></span><span style="--level: 3"></span><span style="--level: 2"></span><span style="--level: 4"></span><span style="--level: 2"></span><span style="--level: 1"></span><span style="--level: 4"></span><span style="--level: 3"></span><span style="--level: 1"></span><span style="--level: 2"></span><span style="--level: 4"></span><span style="--level: 1"></span><span style="--level: 3"></span><span style="--level: 2"></span><span style="--level: 1"></span><span style="--level: 4"></span><span style="--level: 3"></span><span style="--level: 2"></span><span style="--level: 1"></span><span style="--level: 3"></span><span style="--level: 4"></span><span style="--level: 2"></span><span style="--level: 3"></span><span style="--level: 1"></span><span style="--level: 4"></span><span style="--level: 2"></span><span style="--level: 1"></span><span style="--level: 3"></span><span style="--level: 2"></span><span style="--level: 4"></span><span style="--level: 2"></span><span style="--level: 3"></span><span style="--level: 1"></span><span style="--level: 4"></span><span style="--level: 2"></span><span style="--level: 3"></span><span style="--level: 1"></span><span style="--level: 2"></span><span style="--level: 4"></span><span style="--level: 3"></span><span style="--level: 1"></span><span style="--level: 2"></span><span style="--level: 3"></span><span style="--level: 4"></span><span style="--level: 1"></span><span style="--level: 3"></span><span style="--level: 2"></span><span style="--level: 4"></span><span style="--level: 1"></span><span style="--level: 2"></span><span style="--level: 3"></span><span style="--level: 4"></span><span style="--level: 1"></span><span style="--level: 2"></span><span style="--level: 3"></span><span style="--level: 1"></span><span style="--level: 4"></span><span style="--level: 2"></span><span style="--level: 3"></span><span style="--level: 1"></span><span style="--level: 4"></span><span style="--level: 3"></span><span style="--level: 2"></span><span style="--level: 1"></span><span style="--level: 3"></span><span style="--level: 4"></span><span style="--level: 2"></span><span style="--level: 1"></span><span style="--level: 3"></span><span style="--level: 2"></span></div><a class="card-link" href="https://github.com/aaryandhabale2" target="_blank" rel="noopener noreferrer">GitHub profile <span aria-hidden="true">↗</span></a></article>
+            <article class="dashboard-card languages-card"><div class="dashboard-heading"><div><span class="dashboard-kicker">TOP LANGUAGES</span><h3>What I&apos;m using.</h3></div><span class="language-icon" aria-hidden="true">{ }</span></div><div class="language-list"><div><span>Python</span><b>70%</b><i><em style="width:70%"></em></i></div><div><span>Jupyter Notebook</span><b>15%</b><i><em style="width:15%"></em></i></div><div><span>Java</span><b>10%</b><i><em style="width:10%"></em></i></div><div><span>CSS / HTML</span><b>5%</b><i><em style="width:5%"></em></i></div></div><p class="language-footnote">A mix of analysis, experiments, and interfaces.</p></article>
+            <article class="dashboard-card leetcode-card"><div class="dashboard-heading"><div><span class="dashboard-kicker">LEETCODE STATS</span><h3>Problem solving.</h3></div><span class="leetcode-icon" aria-hidden="true">⌘</span></div><div class="leetcode-total"><strong>36</strong><span>Problems solved</span></div><div class="difficulty-list"><div><span><i class="difficulty-dot easy"></i>Easy</span><b>21</b><div class="difficulty-track"><i class="easy-bar"></i></div></div><div><span><i class="difficulty-dot medium"></i>Medium</span><b>5</b><div class="difficulty-track"><i class="medium-bar"></i></div></div><div><span><i class="difficulty-dot hard"></i>Hard</span><b>10</b><div class="difficulty-track"><i class="hard-bar"></i></div></div></div><a class="card-link" href="https://leetcode.com/" target="_blank" rel="noopener noreferrer">LeetCode profile <span aria-hidden="true">↗</span></a></article>
           </div>
         </div>
-        <div class="project-grid" id="project-grid">
-          <article class="project-card project-card-featured" data-category="cv">
-            <a class="project-image" href="https://github.com/aaryandhabale2/satellite-fire-detection-ai" target="_blank" rel="noopener noreferrer" aria-label="View Satellite Fire Alert System on GitHub">
-              <img src="images/project-fire.jpg" alt="Satellite imagery with fire detection markers" loading="lazy" decoding="async" />
-              <span class="image-link" aria-hidden="true">↗</span>
-            </a>
-            <div class="project-info"><div class="project-kicker"><span>01 / COMPUTER VISION</span><span>GEO + ML</span></div><h3>AI-Based Satellite Fire Alert System</h3><p>Exploring how satellite and geospatial data can help surface industrial fire activity and deliver timely alerts.</p><div class="tag-list"><span>Python</span><span>NASA FIRMS</span><span>Geospatial</span></div></div>
-          </article>
-          <article class="project-card" data-category="cv">
-            <a class="project-image" href="https://github.com/aaryandhabale2/AI-Based-Attendance-System-with-Face-And-Voice-Recognization" target="_blank" rel="noopener noreferrer" aria-label="View AI-Based Attendance System on GitHub">
-              <img src="images/project-attendance.jpg" alt="Computer vision attendance system concept in a campus setting" loading="lazy" decoding="async" />
-              <span class="image-link" aria-hidden="true">↗</span>
-            </a>
-            <div class="project-info"><div class="project-kicker"><span>02 / COMPUTER VISION</span><span>TEAM PROJECT</span></div><h3>AI-Based Attendance System</h3><p>A face-recognition attendance concept designed to make classroom check-ins faster and more reliable.</p><div class="tag-list"><span>Python</span><span>Deep learning</span><span>Flask</span></div></div>
-          </article>
-          <article class="project-card" data-category="ml">
-            <a class="project-image" href="https://github.com/aaryandhabale2/Heart-Disease-Prediction" target="_blank" rel="noopener noreferrer" aria-label="View Heart Disease Prediction on GitHub">
-              <img src="images/project-heart.jpg" alt="Machine learning health dashboard with a heart risk visualization" loading="lazy" decoding="async" />
-              <span class="image-link" aria-hidden="true">↗</span>
-            </a>
-            <div class="project-info"><div class="project-kicker"><span>03 / MACHINE LEARNING</span><span>CLASSIFICATION</span></div><h3>Heart Disease Prediction</h3><p>A risk prediction model using health indicators, with a reported test accuracy of 90.16%.</p><div class="tag-list"><span>Python</span><span>Random Forest</span><span>Scikit-learn</span></div></div>
-          </article>
-        </div>
-        <p class="filter-empty" hidden>No projects in this category yet.</p>
       </section>
 
-      <section class="about-section page-shell section-pad" id="about" aria-labelledby="about-title">
-        <div class="about-label"><p class="eyebrow">A LITTLE ABOUT ME</p><span class="about-number">01—03</span></div>
-        <div class="about-content">
-          <h2 id="about-title">Curious by nature.<br /><span>Practical by design.</span></h2>
-          <p>I&apos;m a third-year data science student who enjoys taking a question from raw data to a working, useful system. My current focus is applied AI, computer vision, and full-stack development—with a special interest in satellite and Earth-observation data.</p>
-          <a class="text-link" href="https://www.linkedin.com/in/aaryan-dhabale-385759352" target="_blank" rel="noopener noreferrer">A little more about me <span aria-hidden="true">↗</span></a>
+      <section class="contact-section page-shell section-space" id="contact" aria-labelledby="contact-title">
+        <div class="contact-panel">
+          <div class="contact-copy"><div class="section-marker"><span>06</span><span class="marker-line" aria-hidden="true"></span><span>GET IN TOUCH</span></div><p class="eyebrow">HAVE A QUESTION OR AN IDEA?</p><h2 id="contact-title">Let&apos;s talk<span>.</span></h2><p class="contact-intro">I&apos;d love to hear about what you&apos;re building, learning, or curious about.</p><div class="contact-details"><a href="tel:+918446580151"><span class="detail-icon" aria-hidden="true">↗</span><span><small>PHONE</small><strong>+91 8446580151</strong></span></a><div><span class="detail-icon" aria-hidden="true">⌖</span><span><small>LOCATION</small><strong>Nagpur, Maharashtra, India</strong></span></div><a href="mailto:aaryandhabale2@gmail.com"><span class="detail-icon" aria-hidden="true">@</span><span><small>EMAIL</small><strong>aaryandhabale2@gmail.com</strong></span></a></div></div>
+          <form class="contact-form" id="contact-form">
+            <label for="name">Your name</label><input id="name" name="name" type="text" autocomplete="name" placeholder="How should I call you?" required />
+            <label for="email">Your email</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required />
+            <label for="message">Your message</label><textarea id="message" name="message" rows="4" placeholder="Tell me a little about it..." required></textarea>
+            <button class="button button-primary submit-button" type="submit">Send message <span aria-hidden="true">↗</span></button>
+            <p class="form-note" id="form-note" aria-live="polite">This opens your email app to send the message.</p>
+          </form>
+          <div class="contact-decoration" aria-hidden="true"><span></span><span></span><span></span></div>
         </div>
-        <aside class="focus-card" aria-label="Current areas of focus">
-          <p class="focus-title">CURRENT CURIOSITIES <span>↘</span></p>
-          <ul><li><span>01</span> Computer vision</li><li><span>02</span> Geospatial data</li><li><span>03</span> Applied machine learning</li></ul>
-          <div class="focus-footer"><span>ALWAYS LEARNING</span><span class="focus-signal" aria-hidden="true"></span></div>
-        </aside>
-      </section>
-
-      <section class="toolkit-section page-shell section-pad" id="skills" aria-labelledby="skills-title">
-        <div class="section-heading"><div><p class="eyebrow">TOOLS I REACH FOR</p><h2 id="skills-title">My toolkit<span class="heading-period">.</span></h2></div><p class="section-aside">A growing set of tools for turning questions into working prototypes.</p></div>
-        <div class="toolkit-grid">
-          <div class="toolkit-item"><span class="toolkit-index">01</span><div><h3>Languages</h3><p>Python · C++ · JavaScript · SQL</p></div><span class="toolkit-mark" aria-hidden="true">↗</span></div>
-          <div class="toolkit-item"><span class="toolkit-index">02</span><div><h3>Machine learning</h3><p>Scikit-learn · TensorFlow · PyTorch</p></div><span class="toolkit-mark" aria-hidden="true">↗</span></div>
-          <div class="toolkit-item"><span class="toolkit-index">03</span><div><h3>Computer vision &amp; data</h3><p>OpenCV · Pandas · NumPy</p></div><span class="toolkit-mark" aria-hidden="true">↗</span></div>
-          <div class="toolkit-item"><span class="toolkit-index">04</span><div><h3>Building &amp; shipping</h3><p>React · Git · Flask · Jupyter</p></div><span class="toolkit-mark" aria-hidden="true">↗</span></div>
-        </div>
-      </section>
-
-      <section class="contact-section page-shell" id="contact" aria-labelledby="contact-title">
-        <div class="contact-inner"><p class="eyebrow">HAVE A GOOD PROBLEM?</p><h2 id="contact-title">Let&apos;s make<br />something <span>matter.</span></h2><p>I&apos;m always glad to connect with people building thoughtful things with data and AI.</p><a class="button button-light" href="mailto:aaryandhabale2@gmail.com">aaryandhabale2@gmail.com <span aria-hidden="true">↗</span></a><span class="contact-index" aria-hidden="true">AD / 2026</span></div>
       </section>
     </main>
 
-    <footer class="site-footer page-shell"><a class="footer-brand" href="#top">AARYAN DHABALE<span>© 2026</span></a><p>Built with curiosity in Nagpur, India.</p><div class="footer-links"><a href="https://github.com/aaryandhabale2" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/aaryan-dhabale-385759352" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></footer>
+    <footer class="site-footer page-shell">
+      <a class="footer-brand" href="#top"><span class="brand-mark" aria-hidden="true">AD</span><span>AARYAN DHABALE<small>© <span id="copyright-year">2026</span> · DESIGNED &amp; BUILT WITH CARE</small></span></a>
+      <div class="footer-social"><a href="https://github.com/aaryandhabale2" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/aaryan-dhabale-385759352" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a></div>
+      <a class="back-to-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </footer>
     <script src="script.js" defer></script>
   </body>
 </html>

@@ -18,10 +18,7 @@ if (menuToggle && siteNav) {
     siteNav.classList.toggle('is-open', !isOpen);
   });
 
-  siteNav.querySelectorAll('a').forEach((link) => {
-    link.addEventListener('click', closeMenu);
-  });
-
+  siteNav.querySelectorAll('a').forEach((link) => link.addEventListener('click', closeMenu));
   document.addEventListener('keydown', (event) => {
     if (event.key === 'Escape') closeMenu();
   });
@@ -51,3 +48,26 @@ filterButtons.forEach((button) => {
     if (emptyState) emptyState.hidden = visibleCount > 0;
   });
 });
+
+const contactForm = document.querySelector('#contact-form');
+const formNote = document.querySelector('#form-note');
+
+if (contactForm) {
+  contactForm.addEventListener('submit', (event) => {
+    event.preventDefault();
+    if (!contactForm.reportValidity()) return;
+
+    const formData = new FormData(contactForm);
+    const name = String(formData.get('name') || '').trim();
+    const email = String(formData.get('email') || '').trim();
+    const message = String(formData.get('message') || '').trim();
+    const subject = encodeURIComponent(`Portfolio message from ${name}`);
+    const body = encodeURIComponent(`${message}\n\nFrom: ${name}\nEmail: ${email}`);
+
+    if (formNote) formNote.textContent = 'Opening your email app with your message ready.';
+    window.location.href = `mailto:aaryandhabale2@gmail.com?subject=${subject}&body=${body}`;
+  });
+}
+
+const year = document.querySelector('#copyright-year');
+if (year) year.textContent = String(new Date().getFullYear());
