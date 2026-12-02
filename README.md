@@ -1,9 +1,9 @@
 # 🧠 Aaryan Dhabale — Model Card
 
 > **`aaryan-v2028`** · Data Science undergrad, fine-tuned on Python, ML & real-world data
-> **Status:** 🟢 Actively training · **Deployed at:** [your-portfolio-url.com](https://your-portfolio-url.com)
+> **Status:** 🟢 Actively training · **Deployed at:** [my-appv20.vercel.app](https://my-appv20.vercel.app)
 
-This repo is the **inference interface** for my portfolio. Instead of a boring README, here's my model card, because if I'm going to be an AIML Engineer, I should document myself like a model.
+This repo is the **inference interface** for my personal portfolio. Instead of a standard README, here's my model card—built with HTML, CSS, JavaScript, and Three.js, and hosted on Vercel.
 
 ---
 
@@ -38,87 +38,81 @@ maximize(impact)  s.t.  role = AIML Engineer,  problem = worth solving
 
 ## 🏆 Projects (Benchmarks)
 
-### 🛰️ Industrial Fire / Thermal Source Detection: *Smart India Hackathon*
+### 🛰️ AI-Based Satellite Fire Alert System: *Smart India Hackathon*
 
 | | |
 |---|---|
 | **Problem** | Detecting industrial fire and thermal sources at scale |
-| **Approach** | AI-based detection combining **NASA FIRMS** satellite fire data with **OpenStreetMap** industrial data |
-| **Stack** | `Python` · `Geospatial data` · `ML` *(add: libraries used)* |
-| **Result** | *(add: accuracy / precision / area covered / hackathon outcome)* |
-| **Links** | [`Repo →`](#) · [`Demo →`](#) |
+| **Approach** | AI-based detection & classification combining **NASA FIRMS** satellite fire data, GSM & **OpenStreetMap** industrial data with real-time alerts |
+| **Stack** | `Python` · `Computer Vision` · `Satellite Data` |
+| **Links** | [`Repo →`](https://github.com/aaryandhabale2/satellite-fire-detection-ai) |
 
 > 🌍 Raw data in, real-world signal out. Same pipeline thinking works for any data-heavy domain.
 
 ---
 
-### 🎓 Snap Class: *AI Biometric Attendance*
+### 🎓 AI-Based Attendance System
 
 | | |
 |---|---|
 | **Problem** | Manual attendance is slow and easy to fake |
-| **Approach** | Face-recognition based attendance system, built with a 3-person team |
-| **Stack** | `Python` · `Computer Vision` *(add: OpenCV / face-recognition / etc.)* |
-| **Result** | *(add: recognition accuracy, speed, number of faces tested)* |
-| **Links** | [`Repo →`](#) · [`Demo →`](#) |
+| **Approach** | Automated face and voice recognition-based attendance system for colleges using deep learning |
+| **Stack** | `Python` · `Deep Learning` · `Flask` |
+| **Links** | [`Repo →`](https://github.com/aaryandhabale2/AI-Based-Attendance-System-with-Face-And-Voice-Recognization) |
 
 ---
 
-### ➕ [Project 3]
+### ❤️ Heart Disease Prediction
 
 | | |
 |---|---|
-| **Problem** | One line |
-| **Approach** | One line |
-| **Stack** | `Tech` · `Tech` |
-| **Result** | Numbers, if you have them |
-| **Links** | [`Repo →`](#) · [`Demo →`](#) |
+| **Problem** | Early risk assessment for cardiovascular disease from clinical vitals |
+| **Approach** | Supervised ML classification pipeline using ECG, cholesterol & patient vitals data |
+| **Stack** | `Python` · `Random Forest` · `Scikit-learn` |
+| **Result** | **90.16% accuracy** |
+| **Links** | [`Repo →`](https://github.com/aaryandhabale2/Heart-Disease-Prediction) |
 
 ---
 
 ## 🛠️ Feature Set (Tech Stack)
 
 ```yaml
-languages:   [Python, C++, HTML, CSS, JavaScript]
-ml_ds:       [NumPy, Pandas, Scikit-learn, OpenCV]   # edit as per your stack
+languages:   [Python, Java, HTML, CSS, JavaScript]
+ml_ds:       [TensorFlow, PyTorch, Scikit-learn, OpenCV, Pandas, NumPy]
 geospatial:  [NASA FIRMS, OpenStreetMap]
 tools:       [Git, GitHub, VS Code, Jupyter]
-frontend:    [React / plain HTML+CSS]                # edit
-deployment:  [Vercel / Netlify / GitHub Pages]       # edit
+frontend:    [HTML5, CSS3, JavaScript, Three.js]
+deployment:  [Vercel]
 ```
 
 ---
 
-## ⚙️ Run Inference Locally
+## ⚙️ Run Locally
 
 ```bash
-# 1. Clone the model
-git clone https://github.com/aaryandhabale2/<repo-name>.git
+# 1. Clone the repository
+git clone https://github.com/aaryandhabale2/Portfoilio.git
 
 # 2. Enter the workspace
-cd <repo-name>
+cd Portfoilio
 
-# 3. Install dependencies
-npm install          # or: open index.html directly
-
-# 4. Start serving
-npm run dev
+# 3. Serve locally (or open index.html directly in your browser)
+python -m http.server 3000
 ```
 
-Open **https://joyful-croquembouche-975df3.netlify.app** and you're live.
+Live production site: **[https://my-appv20.vercel.app](https://my-appv20.vercel.app)**
 
 ---
 
 ## 📁 Repo Structure
 
-```
-├── public/          # static assets, images, resume.pdf
-├── src/
-│   ├── components/  # reusable UI blocks
-│   ├── pages/       # Home, Projects, Contact
-│   └── styles/      # CSS
-├── README.md        # ← you are here (the model card)
-└── package.json
+```text
+├── images/          # Logos and project cover images
+├── index.html       # Main portfolio page
+├── style.css        # Styling and responsive layout
+├── script.js        # Three.js 3D globe, animations & interactivity
+├── vercel.json      # Vercel static hosting configuration
+└── README.md        # ← you are here (the model card)
 ```
 
 ---
@@ -136,10 +130,10 @@ Open **https://joyful-croquembouche-975df3.netlify.app** and you're live.
 
 | Endpoint | Link |
 |---|---|
+| 🌐 Portfolio | [my-appv20.vercel.app](https://my-appv20.vercel.app) |
 | 📧 Email | aaryandhabale2@gmail.com |
 | 💼 LinkedIn | [linkedin.com/in/aaryan-dhabale-385759352](https://www.linkedin.com/in/aaryan-dhabale-385759352) |
 | 🐙 GitHub | [github.com/aaryandhabale2](https://github.com/aaryandhabale2) |
-| 📄 Resume | [Download PDF](./public/resume.pdf) |
 
 ---
 
